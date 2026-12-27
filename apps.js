@@ -33,6 +33,18 @@ window.APPS = [
     icon: 'j',
   },
   {
+    id: 'stride',
+    name: 'Stride',
+    tagline: 'Track anything from habits, study hours, savings, project, notes, and to do lists.',
+    points: ['improved user interface, works  fully offline without the need for mobile network, and it also send you reminders'],
+    platform: 'Android',
+    version: '1.0',
+    size: '',
+    status: 'available',
+    file: 'downloads/stride.apk',
+    icon: 's',
+  },
+  {
     id: 'j-ai',
     name: 'SAM AI',
     tagline: 'A voice assistant for your PC. Say a command, it happens.',
