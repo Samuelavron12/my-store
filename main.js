@@ -14,6 +14,7 @@
     pulse: ['#0F1B2A', '<path d="M12 50h18l10-26 16 50 10-24h18" fill="none" stroke="#F5C518" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>'],
     j:     ['#2347F5', '<circle cx="48" cy="48" r="30" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3"/><path d="M52 24v32q0 12-12 12-8 0-11-6" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/><circle cx="74" cy="30" r="5" fill="#F5C518"/>'],
     ai:    ['#F5C518', '<g fill="none" stroke="#0F1B2A" stroke-width="7" stroke-linecap="round"><path d="M22 48v0M34 36v24M48 24v48M62 36v24M74 48v0"/></g>'],
+    stride: ['#0F1B2A', '<g fill="none" stroke="#F5C518" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 68 40 48 53 61 78 34"/><path d="M58 34h20v20"/></g><path d="M20 80h35" fill="none" stroke="#fff" stroke-opacity=".65" stroke-width="5" stroke-linecap="round"/>'],
   };
   function icon(name) {
     const [bg, art] = ICONS[name] || ICONS.pulse;
